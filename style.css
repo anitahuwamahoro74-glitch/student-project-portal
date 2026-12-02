@@ -1,0 +1,143 @@
+/* General Website Styling */
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    color: #333333;
+}
+
+/* Header Styling */
+
+header {
+    background-color: #1e3a8a;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+/* Navigation Styling */
+
+nav {
+    background-color: #222222;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #facc15;
+}
+
+/* Main Content */
+
+main {
+    padding: 20px;
+    margin: 20px;
+    background-color: white;
+}
+
+/* Headings */
+
+h2 {
+    color: #1e3a8a;
+}
+
+h3 {
+    color: #444444;
+}
+
+/* Paragraphs */
+
+p {
+    line-height: 1.6;
+}
+
+/* Footer */
+
+footer {
+    background-color: #222222;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* Form Styling */
+
+input, textarea {
+    width: 90%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #cccccc;
+}
+
+button {
+    background-color: #1e3a8a;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #facc15;
+    color: black;
+}/* CSS Class Selectors */
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.project-card {
+    padding: 18px;
+    border: 1px solid #cccccc;
+    margin-bottom: 16px;
+    border-radius: 8px;
+}
+
+.button-link {
+    display: inline-block;
+    padding: 10px 15px;
+    background-color: #1e3a8a;
+    color: white;
+    text-decoration: none;
+}
+
+/* CSS ID Selector */
+
+#site-title {
+    text-align: center;
+}
+
+/* Grouped Selector */
+
+h1, h2, h3 {
+    font-family: Arial, sans-serif;
+}
+/* Box Model and Page Layout */
+
+* {
+    box-sizing: border-box;
+}
+
+main {
+    width: 90%;
+    max-width: 1100px;
+    margin: 20px auto;
+    padding: 20px;
+}
+
+.project-card {
+    padding: 18px;
+    border: 1px solid #d0d5dd;
+    margin-bottom: 16px;
+}
